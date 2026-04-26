@@ -1,0 +1,10 @@
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+node_modules/
+
+*.swp
+.DS_Store
